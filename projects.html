@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Felix Martin N. Uy - Portfolio</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/images/Logo.png">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- AOS Animation CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css?v=1.1">
+</head>
+
+<body class="bg-dark text-light d-flex flex-column min-vh-100">
+
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top portfolio-nav">
+        <div class="container">
+            <!-- Brand Unit (Logo + Name) -->
+            <a class="navbar-brand d-flex align-items-center" href="index.html">
+                <img src="assets/images/Logo.png" alt="Logo" class="navbar-logo">
+                <span class="portfolio-brand ms-2 fw-bold">Felix Martin N. Uy</span>
+            </a>
+
+            <!-- Mobile toggler -->
+            <button class="navbar-toggler border-0 p-0 shadow-none ms-auto" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navMenu" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Right-aligned nav links -->
+            <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+                <ul class="navbar-nav gap-lg-2">
+                    <li class="nav-item"><a class="nav-link portfolio-nav-link px-3" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link portfolio-nav-link px-3" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link portfolio-nav-link px-3" href="projects.html">Projects</a></li>
+                    <li class="nav-item ms-lg-2">
+                        <a class="btn btn-outline-primary btn-sm rounded-pill px-4 mt-2 mt-lg-0" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+<div class="container py-4 mt-0">
+    <h1 class="text-center mb-5 fw-bold display-5" data-aos="zoom-in">My Projects</h1>
+
+    <div class="row g-4 justify-content-center">
+
+        <!-- Web Inventory System (StockWise) -->
+        <div class="col-md-6 col-lg-5" data-aos="fade-up" data-aos-delay="100">
+            <div class="card bg-dark text-light h-100 shadow border-0">
+                <div class="card-body p-4">
+                    <div class="mb-3">
+                        <span class="badge bg-primary rounded-pill mb-2">PHP</span>
+                        <span class="badge bg-secondary rounded-pill mb-2">MySQL</span>
+                        <span class="badge bg-info text-dark rounded-pill mb-2">Bootstrap</span>
+                    </div>
+                    <h4 class="card-title fw-bold">Web Inventory System (StockWise)</h4>
+                    <p class="card-text text-secondary mb-4">
+                        A comprehensive web-based inventory management and reporting system. Features include secure user roles, stock tracking, and dashboard analytics.
+                    </p>
+                    <a href="web-inventory.html" class="btn btn-outline-light btn-sm rounded-pill px-4">View Project</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Inventory System -->
+        <div class="col-md-6 col-lg-5" data-aos="fade-up" data-aos-delay="200">
+            <div class="card bg-dark text-light h-100 shadow border-0">
+                <div class="card-body p-4">
+                    <div class="mb-3">
+                        <span class="badge" style="background-color: #f89820;">Java</span>
+                        <span class="badge bg-success rounded-pill mb-2">Android Studio</span>
+                        <span class="badge bg-secondary rounded-pill mb-2">SQLite</span>
+                    </div>
+                    <h4 class="card-title fw-bold">Mobile Inventory (Ragstock)</h4>
+                    <p class="card-text text-secondary mb-4">
+                        A mobile application for managing inventory on the go. Allows users to scan, track, and update product quantities directly from an Android device.
+                    </p>
+                    <a href="ragstock.html" class="btn btn-outline-light btn-sm rounded-pill px-4">View Project</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Java GUI Minesweeper Game -->
+        <div class="col-md-6 col-lg-5" data-aos="fade-up" data-aos-delay="300">
+            <div class="card bg-dark text-light h-100 shadow border-0">
+                <div class="card-body p-4">
+                    <div class="mb-3">
+                        <span class="badge" style="background-color: #f89820;">Java</span>
+                        <span class="badge bg-secondary rounded-pill mb-2">Swing</span>
+                        <span class="badge bg-secondary rounded-pill mb-2">AWT</span>
+                    </div>
+                    <h4 class="card-title fw-bold">Java GUI Minesweeper Game</h4>
+                    <p class="card-text text-secondary mb-4">
+                        A fully functional desktop clone of the classic Minesweeper game built using Java's Swing and AWT libraries. Features custom difficulty levels and a dynamic grid.
+                    </p>
+                    <a href="minesweeper.html" class="btn btn-outline-light btn-sm rounded-pill px-4">View Project</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bike E-Commerce UI -->
+        <div class="col-md-6 col-lg-5" data-aos="fade-up" data-aos-delay="400">
+            <div class="card bg-dark text-light h-100 shadow border-0">
+                <div class="card-body p-4">
+                    <div class="mb-3">
+                        <span class="badge bg-primary rounded-pill mb-2">HTML/CSS</span>
+                        <span class="badge bg-secondary rounded-pill mb-2">Bootstrap</span>
+                        <span class="badge bg-warning text-dark rounded-pill mb-2">JavaScript</span>
+                        <span class="badge bg-success rounded-pill mb-2">Node.js</span>
+                    </div>
+                    <h4 class="card-title fw-bold">Bike E-Commerce UI</h4>
+                    <p class="card-text text-secondary mb-4">
+                        A collaborative UI design study for a modern bike store. I contributed to the interface concepts, focusing on typography, layout structure, and the overall visual user experience.
+                    </p>
+                    <a href="bike-ecommerce.html" class="btn btn-outline-light btn-sm rounded-pill px-4">View Project</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<footer class="portfolio-footer mt-auto">
+    <div class="container py-5">
+        <div class="row g-4 align-items-start">
+
+            <!-- Brand Column -->
+            <div class="col-md-4">
+                <h5 class="fw-bold text-light mb-2 portfolio-brand">Felix Martin N. Uy</h5>
+                <p class="text-secondary small">Web Developer & Designer crafting clean, modern digital experiences. Based in the Philippines.</p>
+            </div>
+
+            <!-- Quick Links Column -->
+            <div class="col-md-4 text-md-center">
+                <h6 class="fw-semibold text-light mb-3 text-uppercase" style="letter-spacing: 1px;">Quick Links</h6>
+                <ul class="list-unstyled mb-0">
+                    <li><a href="index.html" class="footer-link">Home</a></li>
+                    <li><a href="about.html" class="footer-link">About</a></li>
+                    <li><a href="projects.html" class="footer-link">Projects</a></li>
+                    <li><a href="contact.html" class="footer-link">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Social Column -->
+            <div class="col-md-4 text-md-end">
+                <h6 class="fw-semibold text-light mb-3 text-uppercase" style="letter-spacing: 1px;">Find Me On</h6>
+                <div class="d-flex gap-3 justify-content-md-end">
+                    <a href="https://www.facebook.com/Kirschblute.30" target="_blank" rel="noopener noreferrer" class="footer-social-btn" title="Facebook">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="https://github.com/Kirschblute-30" target="_blank" rel="noopener noreferrer" class="footer-social-btn" title="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/uy-felix-martin-n-undefined-25642b3b7/" target="_blank" rel="noopener noreferrer" class="footer-social-btn" title="LinkedIn">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Divider + Copyright -->
+        <hr class="border-secondary mt-5 mb-3">
+        <p class="text-secondary text-center small mb-0">&copy; 2026 Felix Martin N. Uy. All rights reserved.</p>
+    </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- AOS Animation JS -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+    AOS.init({
+        duration: 800, // values from 0 to 3000, with step 50ms
+        once: true, // whether animation should happen only once - while scrolling down
+        offset: 100, // offset (in px) from the original trigger point
+    });
+</script>
+
+</body>
+
+</html>
