@@ -1,0 +1,205 @@
+html,
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding-top: 80px; /* Standard offset for fixed floating navbar */
+    overflow-x: hidden;
+    /* Prevent any animation or content from causing horizontal scroll */
+}
+
+/* Animations and Transitions */
+.card {
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5) !important;
+}
+
+.skill-card {
+    transition: 0.3s ease;
+}
+
+.skill-card:hover {
+    transform: translateY(-5px);
+    background-color: #2b3035 !important;
+    /* Slightly lighter than bg-dark */
+    border-color: #0d6efd !important;
+    /* Bootstrap primary color border */
+}
+
+/* Hero adjustments */
+.min-vh-50 {
+    min-height: 50vh;
+}
+
+.hero-section {
+    background: radial-gradient(circle at center, #212529 0%, #1a1d20 100%);
+}
+
+.btn {
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+}
+
+/* ===== Navbar ===== */
+.portfolio-nav {
+    position: fixed !important;
+    top: 14px !important;
+    left: 0 !important;
+    right: 0 !important;
+    margin: 0 auto !important;
+    /* Robust centering independent of document width */
+    width: calc(100% - 32px) !important;
+    max-width: 1140px;
+    z-index: 1030 !important;
+    padding: 0.75rem 0.5rem !important;
+    background: rgba(10, 10, 14, 0.6);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border-radius: 16px !important;
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.navbar-logo {
+    height: 38px;
+    width: auto;
+    filter: drop-shadow(0 0 8px rgba(13, 110, 253, 0.2));
+}
+
+.portfolio-brand {
+    font-size: clamp(1rem, 4vw, 1.35rem);
+    background: linear-gradient(90deg, #ffffff, #90caf9);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: inline-block;
+    max-width: 200px;
+    /* Prevent over-expanding mobile header */
+    transition: all 0.3s ease;
+}
+
+@media (min-width: 992px) {
+    .portfolio-brand {
+        max-width: none;
+    }
+}
+
+@media (max-width: 991.98px) {
+    .portfolio-nav {
+        width: calc(100% - 20px) !important;
+        top: 10px !important;
+        padding: 0.6rem 0.5rem !important;
+    }
+
+    .portfolio-brand {
+        font-size: 1.1rem;
+        max-width: 160px;
+        /* Tighter for small mobile screens */
+    }
+
+    .navbar-collapse {
+        background: rgba(10, 10, 14, 0.98);
+        backdrop-filter: blur(25px);
+        -webkit-backdrop-filter: blur(25px);
+        margin-top: 10px;
+        padding: 24px;
+        border-radius: 14px;
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+    }
+}
+
+.portfolio-nav-link {
+    position: relative;
+    color: rgba(255, 255, 255, 0.75) !important;
+    transition: color 0.3s ease;
+}
+
+.portfolio-nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 0;
+    height: 2px;
+    background: #0d6efd;
+    border-radius: 2px;
+    transition: width 0.3s ease;
+}
+
+.portfolio-nav-link:hover {
+    color: #ffffff !important;
+}
+
+.portfolio-nav-link:hover::after {
+    width: 60%;
+}
+
+/* ===== Footer ===== */
+.portfolio-footer {
+    background: #050508;
+    border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.footer-link {
+    display: block;
+    color: rgba(255, 255, 255, 0.5);
+    text-decoration: none;
+    padding: 4px 0;
+    transition: color 0.3s ease, padding-left 0.3s ease;
+}
+
+.footer-link:hover {
+    color: #90caf9;
+    padding-left: 6px;
+}
+
+.footer-social-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    color: rgba(255, 255, 255, 0.6);
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.footer-social-btn:hover {
+    background: #0d6efd;
+    border-color: #0d6efd;
+    color: #ffffff;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 16px rgba(13, 110, 253, 0.3);
+}
+
+/* Glassmorphism Card Utility */
+.glass-card {
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+}
+
+.floating-illustration {
+    filter: drop-shadow(0 0 30px rgba(13, 110, 253, 0.1));
+    transition: transform 0.5s ease-out;
+}
+
+.floating-illustration:hover {
+    transform: translate(-10px, -10px) rotate(5deg) scale(1.02);
+}
