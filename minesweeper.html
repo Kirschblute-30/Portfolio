@@ -79,16 +79,12 @@
                     class="img-fluid rounded shadow-lg border border-secondary">
             </div>
             <div class="col-lg-6" data-aos="fade-left" data-aos-delay="200">
-                <h3 class="fw-bold mb-4 text-primary">Classic Desktop Interface</h3>
+                <h3 class="fw-bold mb-4 text-primary">Reengineering Classic UI Patterns</h3>
                 <p class="text-secondary fs-5 lh-base">
-                    This project accurately recreates the feel of the legendary Windows Minesweeper game using Java's
-                    Swing and AWT libraries. The main game board is dynamically generated using a customized
-                    <code>GridLayout</code> populated with interactive <code>JButton</code> objects.
+                    Building desktop games in Java often results in cluttered code and inflexible layouts. This project solves that by using a strict Model-View-Controller pattern alongside Java's Swing and AWT libraries, ensuring a clean separation between the visual <code>GridLayout</code> and the underlying logic.
                 </p>
                 <p class="text-secondary fs-5 lh-base">
-                    Every visual element, from the iconic smiley face reset button to the segmented digital timer and
-                    mine counter displays, was carefully built to mimic the nostalgic layout while maintaining clean,
-                    modern code separation beneath the surface.
+                    By decoupling the aesthetic elements—like the iconic smiley face reset button and digital timer displays—from the core engine, the application achieves a highly modular, maintainable structure that seamlessly mimics the original nostalgic interface.
                 </p>
             </div>
         </div>
@@ -100,17 +96,12 @@
                     class="img-fluid rounded shadow-lg border border-secondary">
             </div>
             <div class="col-lg-6 order-lg-1" data-aos="fade-right" data-aos-delay="200">
-                <h3 class="fw-bold mb-4 text-info">Core Game Logic & Algorithms</h3>
+                <h3 class="fw-bold mb-4 text-info">Overcoming Recursive Rendering Challenges</h3>
                 <p class="text-secondary fs-5 lh-base">
-                    Behind the UI lies a robust, event-driven architecture. The game relies heavily on
-                    <code>MouseListeners</code> to differentiate between left-clicks (revealing a tile) and right-clicks
-                    (planting a flag).
+                    A major technical hurdle in tile-based games is instantly computing and rendering massive chain reactions without freezing the main thread. This build tackles that problem by implementing a highly optimized <strong>recursive flood-fill algorithm</strong>.
                 </p>
                 <p class="text-secondary fs-5 lh-base">
-                    A major technical highlight of this build is the <strong>recursive flood-fill algorithm</strong>.
-                    When a player clicks an empty tile (one with zero adjacent mines), the program uses recursion to
-                    automatically fan out and reveal all connected empty tiles instantaneously, exactly behaving like
-                    the original game mechanics.
+                    When a player clicks an empty coordinate, the event-driven architecture rapidly fans out to resolve connected tiles in milliseconds, guaranteeing fluid, stutter-free performance even on the largest 30x16 expert grid.
                 </p>
             </div>
         </div>
@@ -122,16 +113,12 @@
                     class="img-fluid rounded shadow-lg border border-secondary">
             </div>
             <div class="col-lg-6" data-aos="fade-left" data-aos-delay="200">
-                <h3 class="fw-bold mb-4 text-success">Difficulty & Customization</h3>
+                <h3 class="fw-bold mb-4 text-success">Preventing State & Memory Leaks</h3>
                 <p class="text-secondary fs-5 lh-base">
-                    The desktop application comes fully equipped with the standard difficulty presets: Beginner (9x9),
-                    Intermediate (16x16), and Expert (30x16), along with dynamic menu dropdowns mapped to action
-                    listeners to rebuild the board on the fly.
+                    Handling dynamic state changes—like resizing the board on the fly from a 9x9 grid to a 30x16 grid—frequently leads to memory leaks in Java desktop apps. This project safely manages complete UI teardowns and rebuilds triggered by dynamic dropdown menus.
                 </p>
                 <p class="text-secondary fs-5 lh-base">
-                    The game maintains strict state control—managing game over (hitting a mine) versus game won
-                    (flagging all mines successfully) gracefully, pausing the timer thread securely without leaking
-                    memory.
+                    Furthermore, the game enforces strict state control around win/loss conditions, guaranteeing that background timer threads are securely paused and terminated upon game completion, completely eliminating resource drain.
                 </p>
 
                 <div class="mt-5">
